@@ -33,7 +33,7 @@
 | 📁 Repository | 📝 Description | 🚀 Latest Commit |
 | :--- | :--- | :--- |
 | 🌐 **[solomonrajan.github.io](https://github.com/solomonrajan/solomonrajan.github.io)** | A hobby personal website *(Current working repo)* | `8edca29` - feat(about): upgrade Career Evolution Arc to co...<br/>[![Last Commit](https://img.shields.io/github/last-commit/solomonrajan/solomonrajan.github.io?style=flat-square&color=2ea44f)](https://github.com/solomonrajan/solomonrajan.github.io/commits/main) |
-| 👤 **[solomonrajan](https://github.com/solomonrajan/solomonrajan)** | GitHub Profile Readme | `9a15997` - generated 3D contribution graph<br/>[![Last Commit](https://img.shields.io/github/last-commit/solomonrajan/solomonrajan?style=flat-square&color=2ea44f)](https://github.com/solomonrajan/solomonrajan/commits/main) |
+| 👤 **[solomonrajan](https://github.com/solomonrajan/solomonrajan)** | GitHub Profile Readme | `0aa24ca` - generated 3D contribution graph<br/>[![Last Commit](https://img.shields.io/github/last-commit/solomonrajan/solomonrajan?style=flat-square&color=2ea44f)](https://github.com/solomonrajan/solomonrajan/commits/main) |
 <!-- END_COMMIT_TABLE -->
 
 ## 📊 3D GitHub Stats
