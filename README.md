@@ -33,7 +33,7 @@
 | 📁 Repository | 📝 Description | 🚀 Latest Commit |
 | :--- | :--- | :--- |
 | 🌐 **[solomonrajan.github.io](https://github.com/solomonrajan/solomonrajan.github.io)** | A hobby personal website *(Current working repo)* | `7373c91` - feat(ui): upgrade about.html CTAs with Liquid G...<br/>[![Last Commit](https://img.shields.io/github/last-commit/solomonrajan/solomonrajan.github.io?style=flat-square&color=2ea44f)](https://github.com/solomonrajan/solomonrajan.github.io/commits/main) |
-| 👤 **[solomonrajan](https://github.com/solomonrajan/solomonrajan)** | GitHub Profile Readme | `7aa441e` - generated 3D contribution graph<br/>[![Last Commit](https://img.shields.io/github/last-commit/solomonrajan/solomonrajan?style=flat-square&color=2ea44f)](https://github.com/solomonrajan/solomonrajan/commits/main) |
+| 👤 **[solomonrajan](https://github.com/solomonrajan/solomonrajan)** | GitHub Profile Readme | `8c10989` - generated 3D contribution graph<br/>[![Last Commit](https://img.shields.io/github/last-commit/solomonrajan/solomonrajan?style=flat-square&color=2ea44f)](https://github.com/solomonrajan/solomonrajan/commits/main) |
 <!-- END_COMMIT_TABLE -->
 
 ## 📊 3D GitHub Stats
